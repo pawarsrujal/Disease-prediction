@@ -1,9 +1,4 @@
-# Disease Detection Project
 
-[![GitHub Stars](https://img.shields.io/github/stars/codezyman/Disease_detection?style=social)](https://github.com/codezyman/Disease_detection/stargazers)
-[![GitHub Forks](https://img.shields.io/github/forks/codezyman/Disease_detection?style=social)](https://github.com/codezyman/Disease_detection/network/members)
-[![Jupyter Notebook](https://img.shields.io/badge/Language-Jupyter%20Notebook-orange.svg)](https://jupyter.org/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 
 ## Table of Contents
 
@@ -50,8 +45,8 @@ Ensure you have Python installed (version 3.7 or higher recommended) and `pip` f
 
 1.  **Clone the repository:**
     ```bash
-    git clone https://github.com/codezyman/Disease_detection.git
-    cd Disease_detection
+    git clone https://github.com/pawarsrujal/Disease_prediction.git
+    cd Disease_prediction
     ```
 
 2.  **Create a virtual environment (recommended):**
@@ -161,7 +156,7 @@ After installing the prerequisites, you can run the Jupyter Notebook to explore 
 The repository has a simple structure, primarily containing the core Jupyter Notebook.
 
 ```
-Disease_detection/
+Disease_prediction/
 ├── Disease_detection.ipynb  # The main Jupyter Notebook for disease detection
 └── README.md                # This README file
 ```
@@ -203,6 +198,6 @@ Distributed under the MIT License. See `LICENSE` (if created) for more informati
 
 ## Contact
 
-Codezyman - [GitHub Profile](https://github.com/codezyman)
+pawarsrujal - [GitHub Profile](https://github.com/pawarsrujal)
 
-Project Link: [https://github.com/codezyman/Disease_detection](https://github.com/codezyman/Disease_detection)
+Project Link: (https://github.com/pawarsrujal/Disease-prediction)
